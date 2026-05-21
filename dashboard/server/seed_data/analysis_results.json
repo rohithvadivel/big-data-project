@@ -1,0 +1,132 @@
+{
+  "sales": {
+    "byCategory": {
+      "high": {
+        "revenue": 707505.0,
+        "orders": 948
+      },
+      "low": {
+        "revenue": 4026893.0,
+        "orders": 5297
+      },
+      "medium": {
+        "revenue": 3613283.0,
+        "orders": 4754
+      }
+    },
+    "byMonth": {},
+    "byCategoryMonth": {}
+  },
+  "customers": {
+    "byGender": {
+      "F": {
+        "totalSpent": 4198828.0,
+        "orders": 5545,
+        "avgOrder": 757.23
+      },
+      "M": {
+        "totalSpent": 4148853.0,
+        "orders": 5454,
+        "avgOrder": 760.7
+      }
+    },
+    "byAgeGroup": {
+      "Unknown": {
+        "totalSpent": 8347681.0,
+        "orders": 10999,
+        "avgOrder": 758.95
+      }
+    },
+    "byLoyaltyTier": {
+      "Unknown": {
+        "totalSpent": 8347681.0,
+        "orders": 10999,
+        "avgOrder": 758.95
+      }
+    },
+    "segmentation": {
+      "Low (<5K)": 0,
+      "Medium (5K-20K)": 0,
+      "High (20K-50K)": 0,
+      "Premium (50K+)": 0
+    },
+    "totalCustomers": 0,
+    "avgOrderValue": 0.0
+  },
+  "products": {
+    "topProducts": {},
+    "topBrands": {},
+    "bySubcategory": {},
+    "ratingsByCategory": {
+      "high": {
+        "totalRating": 2838.0,
+        "ratingCount": 948,
+        "avgRating": 2.9936708860759493
+      },
+      "low": {
+        "totalRating": 15804.0,
+        "ratingCount": 5297,
+        "avgRating": 2.98357560883519
+      },
+      "medium": {
+        "totalRating": 14251.0,
+        "ratingCount": 4754,
+        "avgRating": 2.9976861590239796
+      }
+    }
+  },
+  "geographic": {
+    "byRegion": {
+      "Unknown": {
+        "revenue": 8347681.0,
+        "orders": 10999,
+        "avgOrder": 758.95
+      }
+    },
+    "byState": {},
+    "byCity": {}
+  },
+  "payments": {
+    "byMethod": {
+      "Unknown": {
+        "revenue": 8347681.0,
+        "orders": 10999,
+        "avgOrder": 758.95
+      }
+    },
+    "byDevicePayment": {
+      "Flight|Unknown": {
+        "revenue": 1345472.0,
+        "orders": 1777,
+        "avgOrder": 757.16
+      },
+      "Road|Unknown": {
+        "revenue": 1343252.0,
+        "orders": 1760,
+        "avgOrder": 763.21
+      },
+      "Ship|Unknown": {
+        "revenue": 5658957.0,
+        "orders": 7462,
+        "avgOrder": 758.37
+      }
+    },
+    "orderStatus": {
+      "0": {
+        "revenue": 3541343.0,
+        "orders": 4436,
+        "avgOrder": 798.32
+      },
+      "1": {
+        "revenue": 4806338.0,
+        "orders": 6563,
+        "avgOrder": 732.34
+      }
+    }
+  },
+  "timeseries": {
+    "hourly": {},
+    "quarterly": {},
+    "dailySampleSize": 0
+  }
+}
